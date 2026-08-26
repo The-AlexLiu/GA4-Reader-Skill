@@ -49,7 +49,7 @@ flowchart LR
 
 ## 双平台安装
 
-前往 [Releases](https://github.com/The-AlexLiu/ga4-reader-skill/releases/latest) 下载：
+前往 [Releases](https://github.com/The-AlexLiu/GA4-Reader-Skill/releases/latest) 下载：
 
 | 平台 | 安装包 | 文档 |
 |---|---|---|
