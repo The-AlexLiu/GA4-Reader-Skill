@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+*token*.json
+application_default_credentials.json
