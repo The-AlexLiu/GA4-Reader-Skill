@@ -1,5 +1,7 @@
 # GA4 Reader Skill
 
+> **项目已合并：** GA4、Google Search Console 与 Google Ads 已统一迁移到 [Growth Data Reader Skill](https://github.com/The-AlexLiu/Growth-Data-Reader-Skill)。本仓库仅保留历史版本，不再单独维护；新安装请使用统一项目的 [Release](https://github.com/The-AlexLiu/Growth-Data-Reader-Skill/releases/latest)。
+
 > 让飞书 Aily 与 WorkBuddy 通过自然语言读取 GA4，并输出可直接用于投放、产品和转化优化的数据结论。
 
 [![GA4](https://img.shields.io/badge/Google%20Analytics-GA4-E37400)](https://developers.google.com/analytics/devguides/reporting/data/v1)
